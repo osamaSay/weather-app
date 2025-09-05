@@ -1,0 +1,154 @@
+/* Reset and Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0d1117;
+  color: #fff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #1a2235;
+}
+header .logo {
+  display: flex;
+  align-items: center;
+}
+header .logo img {
+  width: 40px;
+  margin-right: 10px;
+}
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  position: relative;
+}
+header nav a:hover,
+header nav a.active {
+  color: #00b4d8;
+}
+header nav a.active::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #00b4d8;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+/* Background image for search section if needed */
+.app-container {
+  background: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1500&q=80")
+    no-repeat center/cover;
+  min-height: 100vh;
+}
+
+/* Input Style */
+#search {
+  background-color: #1c1f26;
+  border: none;
+  padding: 1rem 1.5rem;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+#search::placeholder {
+  color: #999;
+}
+
+/* Weather Cards */
+.row.g-0 {
+  gap: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.item {
+  border-radius: 15px;
+  overflow: hidden;
+  flex: 1 1 300px;
+  max-width: 350px;
+}
+
+.bg-main-color {
+  background-color: #1c1f26;
+}
+
+.bg-sec-color {
+  background-color: #20232c;
+}
+
+#today-date,
+#tomorrow-date,
+.item > div:first-child {
+  background-color: #1c1f26;
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+}
+
+.item-content {
+  padding: 1rem 1.5rem;
+}
+
+#today_location {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#today_temp,
+.next_max_temp {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.next_min_temp {
+    color: #636f89;
+}
+
+.item img {
+  width: 80px;
+  height: 80px;
+}
+
+.item-footer {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.text-light-blue {
+  color: #00b4d8 !important;
+}
+
+h3,
+h5 {
+  margin: 0.5rem 0;
+}
+.footer-icons {
+  width: 25px !important;
+  height: 25px !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767px) {
+  .item {
+    margin-bottom: 30px;
+    max-width: 100%;
+  }
+}
+
+/* Optional: hover effect */
+.item:hover {
+  background-color: #2a2f3a;
+  transition: background-color 0.3s ease;
+}
